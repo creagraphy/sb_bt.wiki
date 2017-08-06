@@ -45,4 +45,4 @@ Edit /etc/crontab, and add the following lines (check the directory paths etc.)
 </code></pre>The upload script is optional, you should create that yourself.
 I created one to upload the csv file to my server with scp, and then call a webpage (with curl) that processes the values.
 
-See http://www.web-op-maat.nl/grafieken for the results.
+See https://creagraphy.nl/grafieken for the results.
